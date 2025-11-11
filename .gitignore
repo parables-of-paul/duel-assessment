@@ -1,0 +1,7 @@
+node_modules
+.terraform/
+.terraform.lock.hcl
+lambda_deployment_package.zip
+terraform.tfstate
+terraform.tfstate.backup
+user_data_app/node_modules
